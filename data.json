@@ -1,33 +1,26 @@
 {
-    "timestamp": "2026-12-12 06:46:26",
+    "timestamp": "2026-12-13 05:18:13",
     "data": [
         {
             "ticker": "VUAA.DE",
             "name": "标普500 (VUAA)",
-            "price": 128.0,
-            "change_pct": -1.02,
-            "change_amt": -1.32
-        },
-        {
-            "ticker": "XNAS.DE",
-            "name": "纳指100 (XNAS)",
-            "price": 56.67,
-            "change_pct": -1.03,
-            "change_amt": -0.59
+            "price": 127.9,
+            "change_pct": -0.08,
+            "change_amt": -0.1
         },
         {
             "ticker": "SEC0.DE",
             "name": "全球半导体 (SEC0)",
-            "price": 13.83,
-            "change_pct": -1.14,
-            "change_amt": -0.16
+            "price": 13.89,
+            "change_pct": 0.46,
+            "change_amt": 0.06
         },
         {
             "ticker": "VGWE.DE",
             "name": "全球高息 (VGWE)",
-            "price": 95.81,
-            "change_pct": -1.06,
-            "change_amt": -1.03
+            "price": 95.29,
+            "change_pct": -0.54,
+            "change_amt": -0.52
         }
     ]
 }
