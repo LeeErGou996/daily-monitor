@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-13 05:18:13",
+    "timestamp": "2026-12-14 04:43:03",
     "data": [
         {
             "ticker": "VUAA.DE",
@@ -7,6 +7,13 @@
             "price": 127.9,
             "change_pct": -0.08,
             "change_amt": -0.1
+        },
+        {
+            "ticker": "XNAS.DE",
+            "name": "纳指100 (XNAS)",
+            "price": 57.02,
+            "change_pct": 0.62,
+            "change_amt": 0.35
         },
         {
             "ticker": "SEC0.DE",
