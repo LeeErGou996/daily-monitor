@@ -1,13 +1,6 @@
 {
-    "timestamp": "2026-12-20 18:13:17",
+    "timestamp": "2026-12-21 06:23:09",
     "data": [
-        {
-            "ticker": "VUAA.DE",
-            "name": "标普500 (VUAA)",
-            "price": 129.63,
-            "change_pct": 3.44,
-            "change_amt": 4.31
-        },
         {
             "ticker": "XNAS.DE",
             "name": "纳指100 (XNAS)",
